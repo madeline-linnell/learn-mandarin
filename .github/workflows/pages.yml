@@ -1,0 +1,54 @@
+name: Deploy Mandarin learning app to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Restore generated Google TTS clips
+        id: audio-cache
+        uses: actions/cache@v4
+        with:
+          path: audio-generated
+          key: google-tts-standard-${{ hashFiles('data.json', 'audio-overview.json', 'scripts/generate-audio.mjs') }}
+      - name: Generate Google Standard voice clips
+        if: steps.audio-cache.outputs.cache-hit != 'true'
+        run: node scripts/generate-audio.mjs
+        env:
+          GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload static site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
