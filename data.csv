@@ -1,0 +1,72 @@
+﻿unit,unit_title,id,traditional,simplified,pinyin,english,category
+1,Hello! (你好！),1,你好,你好,nǐ hǎo,Hello,Greeting
+1,Hello! (你好！),2,你,你,nǐ,You,Pronoun
+1,Hello! (你好！),3,好,好,hǎo,Good / Well,Adjective
+1,Hello! (你好！),4,請問,请问,qǐng wèn,May I ask / Excuse me,Phrase
+1,Hello! (你好！),5,請,请,qǐng,Please,Verb
+1,Hello! (你好！),6,問,问,wèn,To ask,Verb
+1,Hello! (你好！),7,叫,叫,jiào,To be called / To call,Verb
+1,Hello! (你好！),8,什麼,什么,shén me,What,Pronoun
+1,Hello! (你好！),9,名字,名字,míng zi,Name,Noun
+1,Hello! (你好！),10,我,我,wǒ,I / Me,Pronoun
+1,Hello! (你好！),11,呢,呢,ne,Question particle (and you?),Particle
+1,Hello! (你好！),12,認識,认识,rèn shi,To know / To meet (someone),Verb
+1,Hello! (你好！),13,很,很,hěn,Very,Adverb
+1,Hello! (你好！),14,高興,高兴,gāo xìng,Glad / Happy,Adjective
+1,Hello! (你好！),15,很高興認識你,很高兴认识你,hěn gāo xìng rèn shi nǐ,Pleased to meet you,Phrase
+1,Hello! (你好！),16,小姐,小姐,xiǎo jie,Miss / Young lady,Noun
+1,Hello! (你好！),17,對不起,对不起,duì bu qǐ,I'm sorry / Excuse me,Phrase
+1,Hello! (你好！),18,姓,姓,xìng,Surname / Family name,Noun / Verb
+1,Hello! (你好！),19,中文,中文,zhōng wén,Chinese language,Noun
+1,Hello! (你好！),20,是,是,shì,To be (am/is/are),Verb
+1,Hello! (你好！),21,你們,你们,nǐ men,You (plural),Pronoun
+1,Hello! (你好！),22,大家,大家,dà jiā,Everyone / Everybody,Pronoun
+1,Hello! (你好！),23,他,他,tā,He / Him,Pronoun
+1,Hello! (你好！),24,她,她,tā,She / Her,Pronoun
+1,Hello! (你好！),25,先生,先生,xiān sheng,Mr. / Gentleman / Husband,Noun
+2,Where are you from? (你是哪里人？),1,早上好,早上好,zǎo shang hǎo,Good morning,Greeting
+2,Where are you from? (你是哪里人？),2,日本,日本,rì běn,Japan,Country
+2,Where are you from? (你是哪里人？),3,日本人,日本人,rì běn rén,Japanese person,Nationality
+2,Where are you from? (你是哪里人？),4,不是,不是,bú shì,No / Not to be,Phrase
+2,Where are you from? (你是哪里人？),5,不,不,bù,Not / No,Adverb
+2,Where are you from? (你是哪里人？),6,人,人,rén,Person / People,Noun
+2,Where are you from? (你是哪里人？),7,哪裡,哪里,nǎ li,Where,Pronoun
+2,Where are you from? (你是哪里人？),8,哪,哪,nǎ,Which,Pronoun
+2,Where are you from? (你是哪里人？),9,國,国,guó,Country / Nation,Noun
+2,Where are you from? (你是哪里人？),10,中國,中国,zhōng guó,China,Country
+2,Where are you from? (你是哪里人？),11,中國人,中国人,zhōng guó rén,Chinese person,Nationality
+2,Where are you from? (你是哪里人？),12,英國,英国,yīng guó,England / UK,Country
+2,Where are you from? (你是哪里人？),13,英國人,英国人,yīng guó rén,British person,Nationality
+2,Where are you from? (你是哪里人？),14,韓國,韩国,hán guó,South Korea,Country
+2,Where are you from? (你是哪里人？),15,韓國人,韩国人,hán guó rén,Korean person,Nationality
+2,Where are you from? (你是哪里人？),16,在,在,zài,In / At / Located at,Preposition
+2,Where are you from? (你是哪里人？),17,住,住,zhù,To live / To reside,Verb
+2,Where are you from? (你是哪里人？),18,住在,住在,zhù zài,To live in / To live at,Verb
+2,Where are you from? (你是哪里人？),19,倫敦,伦敦,lún dūn,London,City
+2,Where are you from? (你是哪里人？),20,北京,北京,běi jīng,Beijing,City
+2,Where are you from? (你是哪里人？),21,哪國人,哪国人,nǎ guó rén,What nationality,Phrase
+2,Where are you from? (你是哪里人？),22,嗎,吗,ma,Question particle (yes/no),Particle
+2,Where are you from? (你是哪里人？),23,太太,太太,tài tai,Mrs. / Wife,Noun
+3,What do you do? (你做什么工作？),1,妹妹,妹妹,mèi mei,Younger sister,Family
+3,What do you do? (你做什么工作？),2,這,这,zhè,This,Pronoun
+3,What do you do? (你做什么工作？),3,弟弟,弟弟,dì di,Younger brother,Family
+3,What do you do? (你做什么工作？),4,和,和,hé,And,Conjunction
+3,What do you do? (你做什么工作？),5,也,也,yě,Also / Too,Adverb
+3,What do you do? (你做什么工作？),6,學生,学生,xué sheng,Student,Profession
+3,What do you do? (你做什么工作？),7,記者,记者,jì zhě,Journalist / Reporter,Profession
+3,What do you do? (你做什么工作？),8,爸爸,爸爸,bà ba,Father / Dad,Family
+3,What do you do? (你做什么工作？),9,做,做,zuò,To do / To make,Verb
+3,What do you do? (你做什么工作？),10,工作,工作,gōng zuò,Work / Job,Noun / Verb
+3,What do you do? (你做什么工作？),11,醫生,医生,yī shēng,Doctor,Profession
+3,What do you do? (你做什么工作？),12,媽媽,妈妈,mā ma,Mother / Mom,Family
+3,What do you do? (你做什么工作？),13,醫院,医院,yī yuàn,Hospital,Workplace
+3,What do you do? (你做什么工作？),14,都,都,dōu,Both / All,Adverb
+3,What do you do? (你做什么工作？),15,家,家,jiā,Family / Home,Noun
+3,What do you do? (你做什么工作？),16,的,的,de,Possessive particle ('s),Particle
+3,What do you do? (你做什么工作？),17,照片,照片,zhào piàn,Photo / Picture,Noun
+3,What do you do? (你做什么工作？),18,哥哥,哥哥,gē ge,Older brother,Family
+3,What do you do? (你做什么工作？),19,學校,学校,xué xiào,School,Workplace
+3,What do you do? (你做什么工作？),20,老師,老师,lǎo shī,Teacher,Profession
+3,What do you do? (你做什么工作？),21,姐姐,姐姐,jiě jie,Older sister,Family
+3,What do you do? (你做什么工作？),22,護士,护士,hù shi,Nurse,Profession
+3,What do you do? (你做什么工作？),23,導遊,导游,dǎo yóu,Tour guide,Profession

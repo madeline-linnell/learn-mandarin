@@ -1,0 +1,845 @@
+{
+  "textbook": "Discover China Student Book One",
+  "authors": [
+    "Ding Anqi",
+    "Lily Jing",
+    "Xin Chen"
+  ],
+  "units": [
+    1,
+    2,
+    3
+  ],
+  "total_vocab_count": 71,
+  "total_quiz_questions": 6,
+  "vocabulary": [
+    {
+      "unit": 1,
+      "unit_title": "Hello! (你好！)",
+      "id": 1,
+      "simplified": "你好",
+      "traditional": "你好",
+      "pinyin": "nǐ hǎo",
+      "english": "Hello",
+      "category": "Greeting"
+    },
+    {
+      "unit": 1,
+      "unit_title": "Hello! (你好！)",
+      "id": 2,
+      "simplified": "你",
+      "traditional": "你",
+      "pinyin": "nǐ",
+      "english": "You",
+      "category": "Pronoun"
+    },
+    {
+      "unit": 1,
+      "unit_title": "Hello! (你好！)",
+      "id": 3,
+      "simplified": "好",
+      "traditional": "好",
+      "pinyin": "hǎo",
+      "english": "Good / Well",
+      "category": "Adjective"
+    },
+    {
+      "unit": 1,
+      "unit_title": "Hello! (你好！)",
+      "id": 4,
+      "simplified": "请问",
+      "traditional": "請問",
+      "pinyin": "qǐng wèn",
+      "english": "May I ask / Excuse me",
+      "category": "Phrase"
+    },
+    {
+      "unit": 1,
+      "unit_title": "Hello! (你好！)",
+      "id": 5,
+      "simplified": "请",
+      "traditional": "請",
+      "pinyin": "qǐng",
+      "english": "Please",
+      "category": "Verb"
+    },
+    {
+      "unit": 1,
+      "unit_title": "Hello! (你好！)",
+      "id": 6,
+      "simplified": "问",
+      "traditional": "問",
+      "pinyin": "wèn",
+      "english": "To ask",
+      "category": "Verb"
+    },
+    {
+      "unit": 1,
+      "unit_title": "Hello! (你好！)",
+      "id": 7,
+      "simplified": "叫",
+      "traditional": "叫",
+      "pinyin": "jiào",
+      "english": "To be called / To call",
+      "category": "Verb"
+    },
+    {
+      "unit": 1,
+      "unit_title": "Hello! (你好！)",
+      "id": 8,
+      "simplified": "什么",
+      "traditional": "什麼",
+      "pinyin": "shén me",
+      "english": "What",
+      "category": "Pronoun"
+    },
+    {
+      "unit": 1,
+      "unit_title": "Hello! (你好！)",
+      "id": 9,
+      "simplified": "名字",
+      "traditional": "名字",
+      "pinyin": "míng zi",
+      "english": "Name",
+      "category": "Noun"
+    },
+    {
+      "unit": 1,
+      "unit_title": "Hello! (你好！)",
+      "id": 10,
+      "simplified": "我",
+      "traditional": "我",
+      "pinyin": "wǒ",
+      "english": "I / Me",
+      "category": "Pronoun"
+    },
+    {
+      "unit": 1,
+      "unit_title": "Hello! (你好！)",
+      "id": 11,
+      "simplified": "呢",
+      "traditional": "呢",
+      "pinyin": "ne",
+      "english": "Question particle (and you?)",
+      "category": "Particle"
+    },
+    {
+      "unit": 1,
+      "unit_title": "Hello! (你好！)",
+      "id": 12,
+      "simplified": "认识",
+      "traditional": "認識",
+      "pinyin": "rèn shi",
+      "english": "To know / To meet (someone)",
+      "category": "Verb"
+    },
+    {
+      "unit": 1,
+      "unit_title": "Hello! (你好！)",
+      "id": 13,
+      "simplified": "很",
+      "traditional": "很",
+      "pinyin": "hěn",
+      "english": "Very",
+      "category": "Adverb"
+    },
+    {
+      "unit": 1,
+      "unit_title": "Hello! (你好！)",
+      "id": 14,
+      "simplified": "高兴",
+      "traditional": "高興",
+      "pinyin": "gāo xìng",
+      "english": "Glad / Happy",
+      "category": "Adjective"
+    },
+    {
+      "unit": 1,
+      "unit_title": "Hello! (你好！)",
+      "id": 15,
+      "simplified": "很高兴认识你",
+      "traditional": "很高興認識你",
+      "pinyin": "hěn gāo xìng rèn shi nǐ",
+      "english": "Pleased to meet you",
+      "category": "Phrase"
+    },
+    {
+      "unit": 1,
+      "unit_title": "Hello! (你好！)",
+      "id": 16,
+      "simplified": "小姐",
+      "traditional": "小姐",
+      "pinyin": "xiǎo jie",
+      "english": "Miss / Young lady",
+      "category": "Noun"
+    },
+    {
+      "unit": 1,
+      "unit_title": "Hello! (你好！)",
+      "id": 17,
+      "simplified": "对不起",
+      "traditional": "對不起",
+      "pinyin": "duì bu qǐ",
+      "english": "I'm sorry / Excuse me",
+      "category": "Phrase"
+    },
+    {
+      "unit": 1,
+      "unit_title": "Hello! (你好！)",
+      "id": 18,
+      "simplified": "姓",
+      "traditional": "姓",
+      "pinyin": "xìng",
+      "english": "Surname / Family name",
+      "category": "Noun / Verb"
+    },
+    {
+      "unit": 1,
+      "unit_title": "Hello! (你好！)",
+      "id": 19,
+      "simplified": "中文",
+      "traditional": "中文",
+      "pinyin": "zhōng wén",
+      "english": "Chinese language",
+      "category": "Noun"
+    },
+    {
+      "unit": 1,
+      "unit_title": "Hello! (你好！)",
+      "id": 20,
+      "simplified": "是",
+      "traditional": "是",
+      "pinyin": "shì",
+      "english": "To be (am/is/are)",
+      "category": "Verb"
+    },
+    {
+      "unit": 1,
+      "unit_title": "Hello! (你好！)",
+      "id": 21,
+      "simplified": "你们",
+      "traditional": "你們",
+      "pinyin": "nǐ men",
+      "english": "You (plural)",
+      "category": "Pronoun"
+    },
+    {
+      "unit": 1,
+      "unit_title": "Hello! (你好！)",
+      "id": 22,
+      "simplified": "大家",
+      "traditional": "大家",
+      "pinyin": "dà jiā",
+      "english": "Everyone / Everybody",
+      "category": "Pronoun"
+    },
+    {
+      "unit": 1,
+      "unit_title": "Hello! (你好！)",
+      "id": 23,
+      "simplified": "他",
+      "traditional": "他",
+      "pinyin": "tā",
+      "english": "He / Him",
+      "category": "Pronoun"
+    },
+    {
+      "unit": 1,
+      "unit_title": "Hello! (你好！)",
+      "id": 24,
+      "simplified": "她",
+      "traditional": "她",
+      "pinyin": "tā",
+      "english": "She / Her",
+      "category": "Pronoun"
+    },
+    {
+      "unit": 1,
+      "unit_title": "Hello! (你好！)",
+      "id": 25,
+      "simplified": "先生",
+      "traditional": "先生",
+      "pinyin": "xiān sheng",
+      "english": "Mr. / Gentleman / Husband",
+      "category": "Noun"
+    },
+    {
+      "unit": 2,
+      "unit_title": "Where are you from? (你是哪里人？)",
+      "id": 1,
+      "simplified": "早上好",
+      "traditional": "早上好",
+      "pinyin": "zǎo shang hǎo",
+      "english": "Good morning",
+      "category": "Greeting"
+    },
+    {
+      "unit": 2,
+      "unit_title": "Where are you from? (你是哪里人？)",
+      "id": 2,
+      "simplified": "日本",
+      "traditional": "日本",
+      "pinyin": "rì běn",
+      "english": "Japan",
+      "category": "Country"
+    },
+    {
+      "unit": 2,
+      "unit_title": "Where are you from? (你是哪里人？)",
+      "id": 3,
+      "simplified": "日本人",
+      "traditional": "日本人",
+      "pinyin": "rì běn rén",
+      "english": "Japanese person",
+      "category": "Nationality"
+    },
+    {
+      "unit": 2,
+      "unit_title": "Where are you from? (你是哪里人？)",
+      "id": 4,
+      "simplified": "不是",
+      "traditional": "不是",
+      "pinyin": "bú shì",
+      "english": "No / Not to be",
+      "category": "Phrase"
+    },
+    {
+      "unit": 2,
+      "unit_title": "Where are you from? (你是哪里人？)",
+      "id": 5,
+      "simplified": "不",
+      "traditional": "不",
+      "pinyin": "bù",
+      "english": "Not / No",
+      "category": "Adverb"
+    },
+    {
+      "unit": 2,
+      "unit_title": "Where are you from? (你是哪里人？)",
+      "id": 6,
+      "simplified": "人",
+      "traditional": "人",
+      "pinyin": "rén",
+      "english": "Person / People",
+      "category": "Noun"
+    },
+    {
+      "unit": 2,
+      "unit_title": "Where are you from? (你是哪里人？)",
+      "id": 7,
+      "simplified": "哪里",
+      "traditional": "哪裡",
+      "pinyin": "nǎ li",
+      "english": "Where",
+      "category": "Pronoun"
+    },
+    {
+      "unit": 2,
+      "unit_title": "Where are you from? (你是哪里人？)",
+      "id": 8,
+      "simplified": "哪",
+      "traditional": "哪",
+      "pinyin": "nǎ",
+      "english": "Which",
+      "category": "Pronoun"
+    },
+    {
+      "unit": 2,
+      "unit_title": "Where are you from? (你是哪里人？)",
+      "id": 9,
+      "simplified": "国",
+      "traditional": "國",
+      "pinyin": "guó",
+      "english": "Country / Nation",
+      "category": "Noun"
+    },
+    {
+      "unit": 2,
+      "unit_title": "Where are you from? (你是哪里人？)",
+      "id": 10,
+      "simplified": "中国",
+      "traditional": "中國",
+      "pinyin": "zhōng guó",
+      "english": "China",
+      "category": "Country"
+    },
+    {
+      "unit": 2,
+      "unit_title": "Where are you from? (你是哪里人？)",
+      "id": 11,
+      "simplified": "中国人",
+      "traditional": "中國人",
+      "pinyin": "zhōng guó rén",
+      "english": "Chinese person",
+      "category": "Nationality"
+    },
+    {
+      "unit": 2,
+      "unit_title": "Where are you from? (你是哪里人？)",
+      "id": 12,
+      "simplified": "英国",
+      "traditional": "英國",
+      "pinyin": "yīng guó",
+      "english": "England / UK",
+      "category": "Country"
+    },
+    {
+      "unit": 2,
+      "unit_title": "Where are you from? (你是哪里人？)",
+      "id": 13,
+      "simplified": "英国人",
+      "traditional": "英國人",
+      "pinyin": "yīng guó rén",
+      "english": "British person",
+      "category": "Nationality"
+    },
+    {
+      "unit": 2,
+      "unit_title": "Where are you from? (你是哪里人？)",
+      "id": 14,
+      "simplified": "韩国",
+      "traditional": "韓國",
+      "pinyin": "hán guó",
+      "english": "South Korea",
+      "category": "Country"
+    },
+    {
+      "unit": 2,
+      "unit_title": "Where are you from? (你是哪里人？)",
+      "id": 15,
+      "simplified": "韩国人",
+      "traditional": "韓國人",
+      "pinyin": "hán guó rén",
+      "english": "Korean person",
+      "category": "Nationality"
+    },
+    {
+      "unit": 2,
+      "unit_title": "Where are you from? (你是哪里人？)",
+      "id": 16,
+      "simplified": "在",
+      "traditional": "在",
+      "pinyin": "zài",
+      "english": "In / At / Located at",
+      "category": "Preposition"
+    },
+    {
+      "unit": 2,
+      "unit_title": "Where are you from? (你是哪里人？)",
+      "id": 17,
+      "simplified": "住",
+      "traditional": "住",
+      "pinyin": "zhù",
+      "english": "To live / To reside",
+      "category": "Verb"
+    },
+    {
+      "unit": 2,
+      "unit_title": "Where are you from? (你是哪里人？)",
+      "id": 18,
+      "simplified": "住在",
+      "traditional": "住在",
+      "pinyin": "zhù zài",
+      "english": "To live in / To live at",
+      "category": "Verb"
+    },
+    {
+      "unit": 2,
+      "unit_title": "Where are you from? (你是哪里人？)",
+      "id": 19,
+      "simplified": "伦敦",
+      "traditional": "倫敦",
+      "pinyin": "lún dūn",
+      "english": "London",
+      "category": "City"
+    },
+    {
+      "unit": 2,
+      "unit_title": "Where are you from? (你是哪里人？)",
+      "id": 20,
+      "simplified": "北京",
+      "traditional": "北京",
+      "pinyin": "běi jīng",
+      "english": "Beijing",
+      "category": "City"
+    },
+    {
+      "unit": 2,
+      "unit_title": "Where are you from? (你是哪里人？)",
+      "id": 21,
+      "simplified": "哪国人",
+      "traditional": "哪國人",
+      "pinyin": "nǎ guó rén",
+      "english": "What nationality",
+      "category": "Phrase"
+    },
+    {
+      "unit": 2,
+      "unit_title": "Where are you from? (你是哪里人？)",
+      "id": 22,
+      "simplified": "吗",
+      "traditional": "嗎",
+      "pinyin": "ma",
+      "english": "Question particle (yes/no)",
+      "category": "Particle"
+    },
+    {
+      "unit": 2,
+      "unit_title": "Where are you from? (你是哪里人？)",
+      "id": 23,
+      "simplified": "太太",
+      "traditional": "太太",
+      "pinyin": "tài tai",
+      "english": "Mrs. / Wife",
+      "category": "Noun"
+    },
+    {
+      "unit": 3,
+      "unit_title": "What do you do? (你做什么工作？)",
+      "id": 1,
+      "simplified": "妹妹",
+      "traditional": "妹妹",
+      "pinyin": "mèi mei",
+      "english": "Younger sister",
+      "category": "Family"
+    },
+    {
+      "unit": 3,
+      "unit_title": "What do you do? (你做什么工作？)",
+      "id": 2,
+      "simplified": "这",
+      "traditional": "這",
+      "pinyin": "zhè",
+      "english": "This",
+      "category": "Pronoun"
+    },
+    {
+      "unit": 3,
+      "unit_title": "What do you do? (你做什么工作？)",
+      "id": 3,
+      "simplified": "弟弟",
+      "traditional": "弟弟",
+      "pinyin": "dì di",
+      "english": "Younger brother",
+      "category": "Family"
+    },
+    {
+      "unit": 3,
+      "unit_title": "What do you do? (你做什么工作？)",
+      "id": 4,
+      "simplified": "和",
+      "traditional": "和",
+      "pinyin": "hé",
+      "english": "And",
+      "category": "Conjunction"
+    },
+    {
+      "unit": 3,
+      "unit_title": "What do you do? (你做什么工作？)",
+      "id": 5,
+      "simplified": "也",
+      "traditional": "也",
+      "pinyin": "yě",
+      "english": "Also / Too",
+      "category": "Adverb"
+    },
+    {
+      "unit": 3,
+      "unit_title": "What do you do? (你做什么工作？)",
+      "id": 6,
+      "simplified": "学生",
+      "traditional": "學生",
+      "pinyin": "xué sheng",
+      "english": "Student",
+      "category": "Profession"
+    },
+    {
+      "unit": 3,
+      "unit_title": "What do you do? (你做什么工作？)",
+      "id": 7,
+      "simplified": "记者",
+      "traditional": "記者",
+      "pinyin": "jì zhě",
+      "english": "Journalist / Reporter",
+      "category": "Profession"
+    },
+    {
+      "unit": 3,
+      "unit_title": "What do you do? (你做什么工作？)",
+      "id": 8,
+      "simplified": "爸爸",
+      "traditional": "爸爸",
+      "pinyin": "bà ba",
+      "english": "Father / Dad",
+      "category": "Family"
+    },
+    {
+      "unit": 3,
+      "unit_title": "What do you do? (你做什么工作？)",
+      "id": 9,
+      "simplified": "做",
+      "traditional": "做",
+      "pinyin": "zuò",
+      "english": "To do / To make",
+      "category": "Verb"
+    },
+    {
+      "unit": 3,
+      "unit_title": "What do you do? (你做什么工作？)",
+      "id": 10,
+      "simplified": "工作",
+      "traditional": "工作",
+      "pinyin": "gōng zuò",
+      "english": "Work / Job",
+      "category": "Noun / Verb"
+    },
+    {
+      "unit": 3,
+      "unit_title": "What do you do? (你做什么工作？)",
+      "id": 11,
+      "simplified": "医生",
+      "traditional": "醫生",
+      "pinyin": "yī shēng",
+      "english": "Doctor",
+      "category": "Profession"
+    },
+    {
+      "unit": 3,
+      "unit_title": "What do you do? (你做什么工作？)",
+      "id": 12,
+      "simplified": "妈妈",
+      "traditional": "媽媽",
+      "pinyin": "mā ma",
+      "english": "Mother / Mom",
+      "category": "Family"
+    },
+    {
+      "unit": 3,
+      "unit_title": "What do you do? (你做什么工作？)",
+      "id": 13,
+      "simplified": "医院",
+      "traditional": "醫院",
+      "pinyin": "yī yuàn",
+      "english": "Hospital",
+      "category": "Workplace"
+    },
+    {
+      "unit": 3,
+      "unit_title": "What do you do? (你做什么工作？)",
+      "id": 14,
+      "simplified": "都",
+      "traditional": "都",
+      "pinyin": "dōu",
+      "english": "Both / All",
+      "category": "Adverb"
+    },
+    {
+      "unit": 3,
+      "unit_title": "What do you do? (你做什么工作？)",
+      "id": 15,
+      "simplified": "家",
+      "traditional": "家",
+      "pinyin": "jiā",
+      "english": "Family / Home",
+      "category": "Noun"
+    },
+    {
+      "unit": 3,
+      "unit_title": "What do you do? (你做什么工作？)",
+      "id": 16,
+      "simplified": "的",
+      "traditional": "的",
+      "pinyin": "de",
+      "english": "Possessive particle ('s)",
+      "category": "Particle"
+    },
+    {
+      "unit": 3,
+      "unit_title": "What do you do? (你做什么工作？)",
+      "id": 17,
+      "simplified": "照片",
+      "traditional": "照片",
+      "pinyin": "zhào piàn",
+      "english": "Photo / Picture",
+      "category": "Noun"
+    },
+    {
+      "unit": 3,
+      "unit_title": "What do you do? (你做什么工作？)",
+      "id": 18,
+      "simplified": "哥哥",
+      "traditional": "哥哥",
+      "pinyin": "gē ge",
+      "english": "Older brother",
+      "category": "Family"
+    },
+    {
+      "unit": 3,
+      "unit_title": "What do you do? (你做什么工作？)",
+      "id": 19,
+      "simplified": "学校",
+      "traditional": "學校",
+      "pinyin": "xué xiào",
+      "english": "School",
+      "category": "Workplace"
+    },
+    {
+      "unit": 3,
+      "unit_title": "What do you do? (你做什么工作？)",
+      "id": 20,
+      "simplified": "老师",
+      "traditional": "老師",
+      "pinyin": "lǎo shī",
+      "english": "Teacher",
+      "category": "Profession"
+    },
+    {
+      "unit": 3,
+      "unit_title": "What do you do? (你做什么工作？)",
+      "id": 21,
+      "simplified": "姐姐",
+      "traditional": "姐姐",
+      "pinyin": "jiě jie",
+      "english": "Older sister",
+      "category": "Family"
+    },
+    {
+      "unit": 3,
+      "unit_title": "What do you do? (你做什么工作？)",
+      "id": 22,
+      "simplified": "护士",
+      "traditional": "護士",
+      "pinyin": "hù shi",
+      "english": "Nurse",
+      "category": "Profession"
+    },
+    {
+      "unit": 3,
+      "unit_title": "What do you do? (你做什么工作？)",
+      "id": 23,
+      "simplified": "导游",
+      "traditional": "導遊",
+      "pinyin": "dǎo yóu",
+      "english": "Tour guide",
+      "category": "Profession"
+    }
+  ],
+  "dialogue_quizzes": [
+    {
+      "id": "q1",
+      "unit": 1,
+      "type": "listening_chinese_respond_chinese",
+      "prompt_en": "You hear: '請問你叫什麼名字？' How do you respond in Chinese?",
+      "audio_text_zh_trad": "請問你叫什麼名字？",
+      "audio_text_pinyin": "Qǐng wèn nǐ jiào shén me míng zi?",
+      "correct_answer_zh_trad": "我叫王大衛。",
+      "correct_answer_pinyin": "Wǒ jiào Wáng Dàwèi.",
+      "correct_answer_en": "My name is David Wang.",
+      "options_zh_trad": [
+        "我叫王大衛。",
+        "我是英國人。",
+        "我在醫院工作。",
+        "早上好！"
+      ],
+      "explanation": "'請問你叫什麼名字？' asks 'May I ask, what is your name?'. The correct response begins with '我叫...' (My name is...)."
+    },
+    {
+      "id": "q2",
+      "unit": 1,
+      "type": "listening_english_respond_chinese",
+      "prompt_en": "You hear in English: 'Pleased to meet you!' How do you say this in Traditional Chinese?",
+      "correct_answer_zh_trad": "很高興認識你！",
+      "correct_answer_pinyin": "Hěn gāo xìng rèn shi nǐ!",
+      "options_zh_trad": [
+        "很高興認識你！",
+        "對不起！",
+        "早上好！",
+        "請問您貴姓？"
+      ],
+      "explanation": "'Pleased to meet you' translates directly to '很高興認識你' (Hěn gāo xìng rèn shi nǐ)."
+    },
+    {
+      "id": "q3",
+      "unit": 2,
+      "type": "listening_chinese_respond_chinese",
+      "prompt_en": "You hear: '你是哪國人？' Choose the correct response in Chinese.",
+      "audio_text_zh_trad": "你是哪國人？",
+      "audio_text_pinyin": "Nǐ shì nǎ guó rén?",
+      "correct_answer_zh_trad": "我是英國人。",
+      "correct_answer_pinyin": "Wǒ shì yīng guó rén.",
+      "correct_answer_en": "I am British.",
+      "options_zh_trad": [
+        "我是英國人。",
+        "我住在倫敦。",
+        "我是老師。",
+        "我叫李先生。"
+      ],
+      "explanation": "'你是哪國人？' asks for nationality. '我是英國人' (I am British) correctly answers the question."
+    },
+    {
+      "id": "q4",
+      "unit": 2,
+      "type": "listening_chinese_respond_chinese",
+      "prompt_en": "You hear: '你住在哪裡？' How do you reply in Chinese?",
+      "audio_text_zh_trad": "你住在哪裡？",
+      "audio_text_pinyin": "Nǐ zhù zài nǎ li?",
+      "correct_answer_zh_trad": "我住在北京。",
+      "correct_answer_pinyin": "Wǒ zhù zài Běijīng.",
+      "correct_answer_en": "I live in Beijing.",
+      "options_zh_trad": [
+        "我住在北京。",
+        "我是中國人。",
+        "我很忙。",
+        "他是我哥哥。"
+      ],
+      "explanation": "'你住在哪裡？' asks 'Where do you live?'. '我住在北京' (I live in Beijing) directly answers with location."
+    },
+    {
+      "id": "q5",
+      "unit": 3,
+      "type": "listening_chinese_respond_chinese",
+      "prompt_en": "You hear: '你做什麼工作？' Select the appropriate Chinese response.",
+      "audio_text_zh_trad": "你做什麼工作？",
+      "audio_text_pinyin": "Nǐ zuò shén me gōng zuò?",
+      "correct_answer_zh_trad": "我是醫生。",
+      "correct_answer_pinyin": "Wǒ shì yī shēng.",
+      "correct_answer_en": "I am a doctor.",
+      "options_zh_trad": [
+        "我是醫生。",
+        "我在醫院。",
+        "這是我爸爸。",
+        "我也很好。"
+      ],
+      "explanation": "'你做什麼工作？' asks 'What is your job?'. '我是醫生' (I am a doctor) states a profession."
+    },
+    {
+      "id": "q6",
+      "unit": 3,
+      "type": "listening_english_respond_chinese",
+      "prompt_en": "You hear in English: 'My mother works at a hospital.' Translate to Chinese.",
+      "correct_answer_zh_trad": "我媽媽在醫院工作。",
+      "correct_answer_pinyin": "Wǒ mā ma zài yī yuàn gōng zuò.",
+      "options_zh_trad": [
+        "我媽媽在醫院工作。",
+        "我媽媽是護士。",
+        "這是我媽媽的照片。",
+        "我媽媽住在倫敦。"
+      ],
+      "explanation": "Subject ('我媽媽') + Location preposition ('在醫院') + Action ('工作') forms '我媽媽在醫院工作'."
+    }
+  ],
+  "audio_overview_outline": {
+    "title": "Why Mandarin Works Like Lego: Discover China Units 1-3 Deep Dive",
+    "hosts": [
+      "AI Host A (Male)",
+      "AI Host B (Female)"
+    ],
+    "topics": [
+      "Modular grammar structures (Subject + Verb + Object)",
+      "Greeting etiquettes (你好 vs 請問)",
+      "Forming nationalities with Country + 人",
+      "Location pattern: 住 + 在 + City vs 在 + Workplace + 工作",
+      "Family tree & Profession lexicon synthesis"
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f4ef">
+  <meta name="description" content="A calm Mandarin practice space for Discover China units 1–3.">
+  <title>Mandarin, in good company</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Mandarin, in good company home">
+        <span class="brand-mark" aria-hidden="true">文</span>
+        <span class="brand-name">GOOD COMPANY <span>MANDARIN PRACTICE</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-link active" data-view="home">Today</button>
+        <button class="nav-link" data-view="flashcards">Flashcards</button>
+        <button class="nav-link" data-view="listening">Listening</button>
+      </nav>
+      <button class="profile-button" aria-label="Your profile">M</button>
+    </header>
+
+    <main id="home" class="page-wrap">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="live-dot"></span> YOUR MANDARIN SPACE</div>
+          <h1>A little practice.<br><em>A lot of progress.</em></h1>
+          <p>Small steps, better conversations. Pick up where you left off and make today’s Mandarin yours.</p>
+          <button class="primary-button" data-view="flashcards">Start a study session <span>↗</span></button>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="sun"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <span class="hero-character character-one">你</span><span class="hero-character character-two">好</span>
+          <span class="hero-character character-three">人</span><span class="hero-character character-four">家</span>
+          <span class="hero-pinyin">nǐ hǎo · rén · jiā</span>
+          <div class="art-caption"><span>01 / 03</span><span>BEGIN WITH A HELLO</span></div>
+        </div>
+      </section>
+
+      <section class="welcome-row">
+        <div><span class="section-kicker">THURSDAY, 5 DECEMBER</span><h2>Good to see you, learner.</h2></div>
+        <span class="streak"><span>✳</span> Your pace, your progress</span>
+      </section>
+
+      <section class="dashboard-grid" aria-label="Study activities">
+        <article class="study-card flash-card-panel">
+          <div class="card-heading"><span class="section-kicker">01 — WORDS THAT STICK</span><span class="round-icon">↗</span></div>
+          <h3>Flashcards</h3><p>Meet a few words, then make them yours.</p>
+          <div class="mini-flash" aria-hidden="true"><span>你好</span><span>nǐ hǎo&nbsp; · &nbsp;hello</span><span class="mini-star">✳</span></div>
+          <div class="card-footer"><span id="vocab-count">71 words · 3 units</span><button class="text-button" data-view="flashcards">Open cards <span>→</span></button></div>
+        </article>
+        <article class="study-card listen-card-panel">
+          <div class="card-heading"><span class="section-kicker">02 — HEAR IT, SAY IT</span><span class="round-icon">↗</span></div>
+          <h3>Listening room</h3><p>Listen closely. Find the words that fit.</p>
+          <div class="sound-waves" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="card-footer"><span>6 dialogue moments</span><button class="text-button" data-view="listening">Enter the room <span>→</span></button></div>
+        </article>
+        <article class="study-card overview-card">
+          <div class="card-heading"><span class="section-kicker">A MOMENT TO LISTEN</span><span class="duration">~ 4 MIN</span></div>
+          <div class="overview-content"><div><h3>Why Mandarin<br>works like Lego</h3><p>A little listening tour through the building blocks of Units 1–3.</p></div><button class="play-overview" id="overview-play" aria-label="Play audio overview">▶</button></div>
+          <div class="overview-progress"><span></span></div><div class="overview-meta"><span id="overview-status">A spoken guide, made for you</span><span>UNITS 01—03</span></div>
+        </article>
+      </section>
+
+      <section class="units-section">
+        <div class="section-title-row"><div><span class="section-kicker">YOUR LEARNING PATH</span><h2>One unit at a time.</h2></div><span class="muted-note">Built around Discover China · Student Book One</span></div>
+        <div class="unit-list" id="unit-list"></div>
+      </section>
+      <p class="source-credit">The learning content in this little app comes from <em>Discover China Student Book One</em>. Find the textbook at <a href="https://www.mydiscoverchina.com/" target="_blank" rel="noopener noreferrer">My Discover China</a>. This app is here for personal study and enjoyment, not for commercial use. Happy learning!</p>
+      <footer class="site-footer"><span>慢慢来 — Take it one step at a time.</span><span>MADE FOR CURIOUS MINDS <b>✳</b></span></footer>
+    </main>
+
+    <section id="study-view" class="page-wrap study-view" hidden>
+      <div class="study-header"><div><button class="back-link" data-view="home">← Today</button><span class="section-kicker" id="study-kicker">YOUR DECK</span><h1 id="study-title">Flashcards</h1><p id="study-subtitle">A little repetition goes a long way.</p></div><div class="study-tools" id="study-tools"></div></div>
+      <div id="flashcard-view" hidden></div>
+      <div id="listening-view" hidden></div>
+    </section>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
