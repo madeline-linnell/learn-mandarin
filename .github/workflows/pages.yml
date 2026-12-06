@@ -26,7 +26,7 @@ jobs:
           node-version: 24
       - name: Restore generated Google TTS clips
         id: audio-cache
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: audio-generated
           key: google-tts-standard-${{ hashFiles('data.json', 'audio-overview.json', 'scripts/generate-audio.mjs') }}
