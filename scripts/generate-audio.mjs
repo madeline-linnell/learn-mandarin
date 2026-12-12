@@ -43,7 +43,7 @@ overview.forEach((segment, index) => clips.push({
   voice: 'en-GB-Standard-A'
 }));
 
-const totalCharacters = clips.reduce((sum, clip) => sum + Array.from(clip.text).length, 0);
+const totalCharacters = clips.reduce((sum, clip) => sum + clip.text.length, 0);
 const maxCharactersPerBuild = 8000;
 if (totalCharacters > maxCharactersPerBuild) {
   throw new Error(`This audio set is ${totalCharacters} characters; the per-build free-use guard is ${maxCharactersPerBuild}.`);
