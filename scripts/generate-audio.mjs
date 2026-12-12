@@ -70,8 +70,8 @@ for (const [index, clip] of clips.entries()) {
     })
   });
   if (!response.ok) {
-    const details = await response.text();
-    // throw new Error(`Google Cloud TTS failed (${response.status}): ${details}`);
+    //const details = await response.text();
+    throw new Error(`Google Cloud TTS failed `); //(${response.status}): ${details}
   }
   const result = await response.json();
   await writeFile(path.join(outputDirectory, filename), Buffer.from(result.audioContent, 'base64'));
