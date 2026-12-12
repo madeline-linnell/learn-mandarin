@@ -74,7 +74,7 @@ for (const [index, clip] of clips.entries()) {
     //throw new Error(`Google Cloud TTS failed `); //(${response.status}): ${details}
   }
   const result = await response.json();
-  if ( result ) {
+  if ( typeof result !== 'undefined' ) {
     await writeFile(path.join(outputDirectory, filename), Buffer.from(result.audioContent, 'base64'));
     manifest[clip.key] = `./audio-generated/${filename}`;
     console.log(`Generated ${index + 1}/${clips.length}: ${clip.key}`);
