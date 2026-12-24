@@ -10,6 +10,12 @@ const root = process.cwd();
 const outputDirectory = path.join(root, 'audio-generated');
 const dataset = JSON.parse(await readFile(path.join(root, 'data.json'), 'utf8'));
 const overview = JSON.parse(await readFile(path.join(root, 'audio-overview.json'), 'utf8'));
+
+if (!dataset || !overview )
+{
+  throw new Error('Set dataset or overview json files before generating audio.');
+}
+
 const clips = [];
 
 for (const word of dataset.vocabulary) {
