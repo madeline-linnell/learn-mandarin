@@ -67,11 +67,11 @@ if ( !clips.entries() )
   throw new Error('No entries for audio clips to process.');
 }
 
-var response = []
+var result = {}
 try {
   for (const [index, clip] of clips.entries()) {
     const filename = `${clip.key}.mp3`;
-    response = await fetch('https://texttospeech.googleapis.com/v1/text:synthesize', {
+    const response = await fetch('https://texttospeech.googleapis.com/v1/text:synthesize', {
       method: 'POST',
       headers: {
         'content-type': 'application/json',
@@ -84,7 +84,7 @@ try {
       })
     });
     
-    const result = await response.json();
+    result = await response.json();
     if ( typeof result !== 'undefined' || ! result ) {
       await writeFile(path.join(outputDirectory, filename), Buffer.from(result.audioContent, 'base64'));
       manifest[clip.key] = `./audio-generated/${filename}`;
@@ -97,5 +97,5 @@ try {
 
 }
 catch (err) {
-  response.status(500).json({ message: err.message || "Something went wrong." });
+  result.json({ message: err.message || "Something went wrong." });
 }
