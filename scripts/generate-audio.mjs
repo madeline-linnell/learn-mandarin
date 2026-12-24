@@ -61,31 +61,41 @@ if (totalCharacters > maxCharactersPerBuild) {
 
 await mkdir(outputDirectory, { recursive: true });
 const manifest = {};
-for (const [index, clip] of clips.entries()) {
-  const filename = `${clip.key}.mp3`;
-  const response = await fetch('https://texttospeech.googleapis.com/v1/text:synthesize', {
-    method: 'POST',
-    headers: {
-      'content-type': 'application/json',
-      'x-goog-api-key': apiKey
-    },
-    body: JSON.stringify({
-      input: { text: clip.text },
-      voice: { languageCode: clip.languageCode, name: clip.voice },
-      audioConfig: { audioEncoding: 'MP3', speakingRate: 0.9 }
-    })
-  });
-  if (!response.ok) {
-    //const details = await response.text();
-    //throw new Error(`Google Cloud TTS failed `); //(${response.status}): ${details}
-  }
-  const result = await response.json();
-  if ( typeof result !== 'undefined' ) {
-    await writeFile(path.join(outputDirectory, filename), Buffer.from(result.audioContent, 'base64'));
-    manifest[clip.key] = `./audio-generated/${filename}`;
-    console.log(`Generated ${index + 1}/${clips.length}: ${clip.key}`);
-  }
+
+if ( !clips.entries() )
+{
+  throw new Error('No entries for audio clips to process.');
 }
 
-await writeFile(path.join(outputDirectory, 'manifest.json'), `${JSON.stringify(manifest, null, 2)}\n`);
-console.log(`Generated ${clips.length} clips (${totalCharacters} input characters) with Google Standard voices.`);
+response = []
+try {
+  for (const [index, clip] of clips.entries()) {
+    const filename = `${clip.key}.mp3`;
+    const response = await fetch('https://texttospeech.googleapis.com/v1/text:synthesize', {
+      method: 'POST',
+      headers: {
+        'content-type': 'application/json',
+        'x-goog-api-key': apiKey
+      },
+      body: JSON.stringify({
+        input: { text: clip.text },
+        voice: { languageCode: clip.languageCode, name: clip.voice },
+        audioConfig: { audioEncoding: 'MP3', speakingRate: 0.9 }
+      })
+    });
+    
+    const result = await response.json();
+    if ( typeof result !== 'undefined' || ! result ) {
+      await writeFile(path.join(outputDirectory, filename), Buffer.from(result.audioContent, 'base64'));
+      manifest[clip.key] = `./audio-generated/${filename}`;
+      console.log(`Generated ${index + 1}/${clips.length}: ${clip.key}`);
+    }
+  }
+  
+  await writeFile(path.join(outputDirectory, 'manifest.json'), `${JSON.stringify(manifest, null, 2)}\n`);
+  console.log(`Generated ${clips.length} clips (${totalCharacters} input characters) with Google Standard voices.`);
+
+}
+catch (err) {
+  response.status(500).json({ message: err.message || "Something went wrong." });
+}
