@@ -67,11 +67,11 @@ if ( !clips.entries() )
   throw new Error('No entries for audio clips to process.');
 }
 
-response = []
+var response = []
 try {
   for (const [index, clip] of clips.entries()) {
     const filename = `${clip.key}.mp3`;
-    const response = await fetch('https://texttospeech.googleapis.com/v1/text:synthesize', {
+    response = await fetch('https://texttospeech.googleapis.com/v1/text:synthesize', {
       method: 'POST',
       headers: {
         'content-type': 'application/json',
