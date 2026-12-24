@@ -97,5 +97,5 @@ try {
 
 }
 catch (err) {
-  result.json({ message: err.message || "Something went wrong." });
+  console.log({ message: err.message || "Something went wrong." });
 }
